@@ -4,7 +4,7 @@ Tags: media, folders, ai, mcp, abilities
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.5.0
+Stable tag: 1.5.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -32,6 +32,9 @@ For client configuration (Claude, GitHub Copilot, Cursor) and usage examples, se
 4. Activate the plugin through WordPress admin
 
 == Changelog ==
+
+= 1.5.1 =
+* Changed: Tested up to WordPress 7.2.
 
 = 1.5.0 =
 * Added: Per-user, transient-backed call-rate limiting on mutating abilities. Write abilities (`vmfo/add-to-folder`, `vmfo/remove-from-folder`, `vmfo-cleanup/archive`) are capped at 30 calls/min; destructive abilities (`vmfo/delete-folder`, `vmfo-cleanup/trash`, `vmfo-cleanup/delete`) at 10 calls/min. Exhaustion returns HTTP 429 `rate_limit_exceeded` with a `retry_after`; tunable via the `vmfa_ai_ability_rate_limit` filter.
