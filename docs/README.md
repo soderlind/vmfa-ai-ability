@@ -27,7 +27,7 @@ POST to `https://example.com/wp-json/mcp/mcp-adapter-default-server` with a `Bas
 
 | Requirement | Notes |
 |---|---|
-| WordPress 6.8+ | Required for the Abilities API |
+| WordPress 7.0+ | Required for the Abilities API |
 | [Virtual Media Folders](https://github.com/soderlind/virtual-media-folders) | Base plugin — always required |
 | [VMFA AI Ability](https://github.com/soderlind/vmfa-ai-ability) | This plugin |
 | [WordPress MCP Adapter](https://github.com/wordpress/mcp-adapter) | Exposes abilities as MCP tools |

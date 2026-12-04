@@ -34,6 +34,7 @@ For client configuration (Claude, GitHub Copilot, Cursor) and usage examples, se
 == Changelog ==
 
 = 1.5.1 =
+* Changed: Minimum WordPress version is now 7.0.
 * Changed: Tested up to WordPress 7.2.
 
 = 1.5.0 =

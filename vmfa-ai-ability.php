@@ -4,7 +4,7 @@
  * Plugin URI:        https://github.com/soderlind/vmfa-ai-ability
  * Description:       Exposes Virtual Media Folders operations as WordPress Abilities API tools for AI agents and MCP adapters. Add-on for Virtual Media Folders.
  * Version:           1.5.1
- * Requires at least: 6.8
+ * Requires at least: 7.0
  * Requires PHP:      8.3
  * Requires Plugins:  virtual-media-folders
  * Author:            Per Soderlind
