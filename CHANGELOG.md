@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Minimum WordPress version is now 7.0.
 - Tested up to WordPress 7.2.
 
 ## [1.5.0] - 2026-09-16
